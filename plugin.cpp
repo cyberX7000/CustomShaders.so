@@ -26,3 +26,4 @@ extern "C" __attribute__((visibility("default")))
 const char* CustomGraphics_GetBuildStatus() {
     return "diagnostic-scaffold-no-render-hooks";
 }
+
