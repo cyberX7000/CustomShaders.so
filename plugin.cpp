@@ -27,3 +27,4 @@ const char* CustomGraphics_GetBuildStatus() {
     return "diagnostic-scaffold-no-render-hooks";
 }
 
+
